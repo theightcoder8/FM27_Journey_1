@@ -1,0 +1,169 @@
+league,position,team,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,points_deducted
+League Two,1,Bristol Rovers,6,3,2,1,8,5,3,11,0
+League Two,2,Chesterfield,6,3,2,1,8,5,3,11,0
+League Two,3,Tranmere Rovers,6,3,1,2,8,7,1,10,0
+League Two,4,Shrewsbury Town,6,3,1,2,8,7,1,10,0
+League Two,5,Accrington Stanley,6,3,1,2,7,6,1,10,0
+League Two,6,Fleetwood Town,6,3,1,2,7,6,1,10,0
+League Two,7,Colchester United,6,2,3,1,11,6,5,9,0
+League Two,8,Rochdale,6,2,3,1,7,5,2,9,0
+League Two,9,Swindon Town,6,2,3,1,8,8,0,9,0
+League Two,10,Newport County,6,3,0,3,6,10,-4,9,0
+League Two,11,Port Vale,6,1,5,0,8,6,2,8,0
+League Two,12,Walsall,6,1,5,0,7,5,2,8,0
+League Two,13,Rotherham United,6,2,2,2,6,5,1,8,0
+League Two,14,Grimsby Town,6,2,2,2,6,6,0,8,0
+League Two,15,Northampton Town,6,2,1,3,9,7,2,7,0
+League Two,16,York City,6,1,4,1,8,8,0,7,0
+League Two,17,Oldham Athletic,6,1,4,1,6,6,0,7,0
+League Two,18,Crewe Alexandra,6,1,4,1,8,11,-3,7,0
+League Two,19,Salford City,6,1,3,2,8,9,-1,6,0
+League Two,20,Cheltenham Town,6,1,2,3,6,9,-3,5,0
+League Two,21,Crawley Town,6,1,2,3,6,10,-4,5,0
+League Two,22,Barnet,6,0,4,2,5,7,-2,4,0
+League Two,23,Gillingham,6,0,4,2,4,7,-3,4,0
+League Two,24,Exeter City,6,0,3,3,5,9,-4,3,0
+League One,1,Leicester City,6,3,3,0,10,3,7,12,0
+League One,2,Stockport County,6,3,3,0,6,2,4,12,0
+League One,3,AFC Wimbledon,6,4,0,2,9,7,2,12,0
+League One,4,Leyton Orient,6,3,2,1,8,4,4,11,0
+League One,5,Luton Town,6,3,2,1,5,2,3,11,0
+League One,6,Mansfield Town,6,3,2,1,6,4,2,11,0
+League One,7,Doncaster Rovers,6,3,1,2,10,6,4,10,0
+League One,8,Reading,6,3,1,2,8,6,2,10,0
+League One,9,Huddersfield Town,6,3,1,2,7,6,1,10,0
+League One,10,Stevenage,6,2,3,1,6,4,2,9,0
+League One,11,Milton Keynes Dons,6,2,3,1,5,4,1,9,0
+League One,12,Burton Albion,6,2,2,2,5,6,-1,8,0
+League One,13,Peterborough United,6,1,4,1,5,5,0,7,0
+League One,14,Sheffield Wednesday,5,2,1,2,7,8,-1,7,0
+League One,15,Bromley,6,2,1,3,7,8,-1,7,0
+League One,16,Blackpool,6,2,1,3,5,6,-1,7,0
+League One,17,Oxford United,6,1,4,1,4,5,-1,7,0
+League One,18,Wycombe Wanderers,5,1,3,1,4,4,0,6,0
+League One,19,Bradford City,5,1,2,2,5,5,0,5,0
+League One,20,Barnsley,6,1,2,3,6,11,-5,5,0
+League One,21,Cambridge United,5,1,1,3,4,6,-2,4,0
+League One,22,Wigan Athletic,6,0,2,4,2,7,-5,2,0
+League One,23,Plymouth Argyle,6,0,2,4,4,10,-6,2,0
+League One,24,Notts County,6,0,2,4,2,11,-9,2,0
+Championship,1,Wolverhampton Wanderers,6,3,3,0,11,5,6,12,0
+Championship,2,Birmingham City,7,3,3,1,10,7,3,12,0
+Championship,3,Burnley,7,3,3,1,9,6,3,12,0
+Championship,4,Norwich City,7,2,5,0,10,8,2,11,0
+Championship,5,Derby County,6,2,4,0,10,6,4,10,0
+Championship,6,Middlesbrough,7,2,4,1,13,11,2,10,0
+Championship,7,West Bromwich Albion,6,3,1,2,9,8,1,10,0
+Championship,8,Bolton Wanderers,6,3,1,2,8,8,0,10,0
+Championship,9,Charlton Athletic,7,3,0,4,12,9,3,9,0
+Championship,10,West Ham United,6,2,3,1,9,7,2,9,0
+Championship,11,Bristol City,6,2,3,1,7,9,-2,9,0
+Championship,12,Blackburn Rovers,6,2,2,2,7,5,2,8,0
+Championship,13,Sheffield United,6,2,2,2,8,7,1,8,0
+Championship,14,Watford,7,2,2,3,8,8,0,8,0
+Championship,15,Cardiff City,6,2,2,2,7,8,-1,8,0
+Championship,16,Queens Park Rangers,7,2,2,3,6,8,-2,8,0
+Championship,17,Stoke City,6,2,2,2,6,9,-3,8,0
+Championship,18,Swansea City,6,2,1,3,5,5,0,7,0
+Championship,19,Preston North End,7,1,3,3,6,9,-3,6,0
+Championship,20,Portsmouth,6,1,3,2,4,9,-5,6,0
+Championship,21,Millwall,7,1,2,4,6,13,-7,5,0
+Championship,22,Southampton,6,2,2,2,9,7,2,4,4
+Championship,23,Wrexham,7,0,4,3,3,7,-4,4,0
+Championship,24,Lincoln City,6,0,3,3,7,11,-4,3,0
+Premier League,1,Manchester United,4,4,0,0,10,4,6,12,0
+Premier League,2,Nottingham Forest,4,4,0,0,6,2,4,12,0
+Premier League,3,Arsenal,4,3,1,0,8,2,6,10,0
+Premier League,4,Crystal Palace,4,3,1,0,6,3,3,10,0
+Premier League,5,Brentford,4,3,0,1,7,2,5,9,0
+Premier League,6,Sunderland,4,2,2,0,6,4,2,8,0
+Premier League,7,Chelsea,4,2,1,1,9,6,3,7,0
+Premier League,8,Brighton & Hove Albion,4,2,1,1,6,4,2,7,0
+Premier League,9,Newcastle United,4,1,3,0,5,3,2,6,0
+Premier League,10,Tottenham Hotspur,4,1,1,2,5,6,-1,4,0
+Premier League,11,AFC Bournemouth,4,1,1,2,4,5,-1,4,0
+Premier League,12,Liverpool,4,1,1,2,3,5,-2,4,0
+Premier League,13,Manchester City,4,1,0,3,5,6,-1,3,0
+Premier League,14,Fulham,4,1,0,3,5,7,-2,3,0
+Premier League,15,Hull City,4,0,3,1,5,7,-2,3,0
+Premier League,16,Ipswich Town,4,0,2,2,4,7,-3,2,0
+Premier League,17,Aston Villa,4,0,2,2,3,7,-4,2,0
+Premier League,18,Everton,4,0,1,3,6,9,-3,1,0
+Premier League,19,Leeds United,4,0,1,3,2,9,-7,1,0
+Premier League,20,Coventry City,4,0,1,3,1,8,-7,1,0
+Spanish First Division,1,A. Madrid,6,6,0,0,17,4,13,18,0
+Spanish First Division,2,Barcelona,6,4,2,0,12,5,7,14,0
+Spanish First Division,3,Alavés,6,4,2,0,8,3,5,14,0
+Spanish First Division,4,R. Madrid,6,4,1,1,11,5,6,13,0
+Spanish First Division,5,Valencia,6,3,2,1,9,6,3,11,0
+Spanish First Division,6,Vallecano,6,3,1,2,5,4,1,10,0
+Spanish First Division,7,Espanyol,6,3,0,3,6,10,-4,9,0
+Spanish First Division,8,Real San Sebastián,6,2,2,2,6,6,0,8,0
+Spanish First Division,9,Getafe,6,2,2,2,5,5,0,8,0
+Spanish First Division,10,Sevilla,6,1,4,1,7,5,2,7,0
+Spanish First Division,11,Elche,6,1,4,1,4,4,0,7,0
+Spanish First Division,12,Real Hispalis,6,1,3,2,6,7,-1,6,0
+Spanish First Division,13,A. Bilbao,6,1,3,2,8,8,0,6,0
+Spanish First Division,14,Málaga,6,2,0,4,7,7,0,6,0
+Spanish First Division,15,R. Santander,6,1,2,3,6,11,-5,5,0
+Spanish First Division,16,Villarreal,6,1,2,3,4,8,-4,5,0
+Spanish First Division,17,Atlético Pamplona,6,1,2,3,4,9,-5,5,0
+Spanish First Division,18,Coruña,6,1,1,4,4,9,-5,4,0
+Spanish First Division,19,Levante,6,1,1,4,5,13,-8,4,0
+Spanish First Division,20,Vigo,6,1,0,5,5,10,-5,3,0
+Italian Serie A,1,Juventus,4,4,0,0,10,3,7,12,0
+Italian Serie A,2,Lago,4,4,0,0,6,1,5,12,0
+Italian Serie A,3,Parthenope,4,3,1,0,6,2,4,10,0
+Italian Serie A,4,Bergamo,4,3,0,1,8,4,4,9,0
+Italian Serie A,5,Capitolini Celesti,4,3,0,1,6,2,4,9,0
+Italian Serie A,6,Casciavit Milano,4,3,0,1,5,2,3,9,0
+Italian Serie A,7,Udinese Calcio,4,2,1,1,5,3,2,7,0
+Italian Serie A,8,Blu-neri Milano,4,2,1,1,5,5,0,7,0
+Italian Serie A,9,Laguna,4,2,0,2,3,4,-1,6,0
+Italian Serie A,10,Associazione Calcio Monza,4,2,0,2,4,6,-2,6,0
+Italian Serie A,11,Ciociaria,4,1,2,1,2,3,-1,5,0
+Italian Serie A,12,Bologna FC 1909,4,1,1,2,4,6,-2,4,0
+Italian Serie A,13,Torino,4,1,1,2,4,6,-2,4,0
+Italian Serie A,14,Associazione Sportiva Roma,4,1,0,3,2,4,-2,3,0
+Italian Serie A,15,U.S. Sassuolo Calcio,4,1,0,3,3,6,-3,3,0
+Italian Serie A,16,Parma Calcio 1913,4,1,0,3,3,7,-4,3,0
+Italian Serie A,17,Unione Sportiva Lecce,4,0,2,2,3,5,-2,2,0
+Italian Serie A,18,Genoa,4,0,2,2,1,4,-3,2,0
+Italian Serie A,19,Cagliari Calcio,4,0,1,3,1,4,-3,1,0
+Italian Serie A,20,ACF Fiorentina,4,0,0,4,2,6,-4,0,0
+Bundesliga,1,FC Bayern München,3,3,0,0,9,1,8,9,0
+Bundesliga,2,TSG 1899 Hoffenheim,3,3,0,0,5,0,5,9,0
+Bundesliga,3,Eintracht Frankfurt,3,2,1,0,5,1,4,7,0
+Bundesliga,4,Sport-Club Freiburg,3,2,1,0,5,2,3,7,0
+Bundesliga,5,Borussia Dortmund,3,2,0,1,3,1,2,6,0
+Bundesliga,6,RB Leipzig,3,1,2,0,6,4,2,5,0
+Bundesliga,7,Borussia Mönchengladbach,3,1,1,1,5,4,1,4,0
+Bundesliga,8,Bayer 04 Leverkusen,3,1,1,1,4,3,1,4,0
+Bundesliga,9,SV Werder Bremen,3,1,1,1,4,5,-1,4,0
+Bundesliga,10,SC Paderborn 07,3,1,1,1,2,3,-1,4,0
+Bundesliga,11,FC Schalke 04,3,1,1,1,2,3,-1,4,0
+Bundesliga,12,1. FC Union Berlin,3,1,0,2,2,2,0,3,0
+Bundesliga,13,1. FSV Mainz 05,3,0,2,1,3,4,-1,2,0
+Bundesliga,14,FC Augsburg,3,0,2,1,1,4,-3,2,0
+Bundesliga,15,Hamburger Sport-Verein,3,0,1,2,2,5,-3,1,0
+Bundesliga,16,1. FC Köln,3,0,1,2,1,5,-4,1,0
+Bundesliga,17,VfB Stuttgart,3,0,1,2,1,5,-4,1,0
+Bundesliga,18,SV Elversberg,3,0,0,3,1,9,-8,0,0
+Ligue 1 McDonald's,1,Paris Saint-Germain,4,4,0,0,10,1,9,12,0
+Ligue 1 McDonald's,2,OGC Nice,4,3,1,0,7,1,6,10,0
+Ligue 1 McDonald's,3,FC Lorient,4,3,1,0,6,1,5,10,0
+Ligue 1 McDonald's,4,Toulouse FC,4,3,0,1,5,3,2,9,0
+Ligue 1 McDonald's,5,Stade Rennais FC,4,2,1,1,4,4,0,7,0
+Ligue 1 McDonald's,6,Le Mans FC,4,2,1,1,4,4,0,7,0
+Ligue 1 McDonald's,7,Olympique Lyonnais,4,2,0,2,6,5,1,6,0
+Ligue 1 McDonald's,8,AS Monaco,4,2,0,2,7,7,0,6,0
+Ligue 1 McDonald's,9,Paris FC,4,1,2,1,4,5,-1,5,0
+Ligue 1 McDonald's,10,RC Strasbourg Alsace,4,1,1,2,6,6,0,4,0
+Ligue 1 McDonald's,11,RC Lens,4,1,1,2,1,2,-1,4,0
+Ligue 1 McDonald's,12,Olympique de Marseille,4,1,1,2,5,7,-2,4,0
+Ligue 1 McDonald's,13,LOSC,4,1,1,2,4,7,-3,4,0
+Ligue 1 McDonald's,14,AJ Auxerre,4,1,0,3,4,6,-2,3,0
+Ligue 1 McDonald's,15,Angers SCO,4,1,0,3,3,5,-2,3,0
+Ligue 1 McDonald's,16,Stade Brestois 29,4,1,0,3,3,6,-3,3,0
+Ligue 1 McDonald's,17,Havre AC,4,1,0,3,3,8,-5,3,0
+Ligue 1 McDonald's,18,ESTAC Troyes,4,0,2,2,2,6,-4,2,0

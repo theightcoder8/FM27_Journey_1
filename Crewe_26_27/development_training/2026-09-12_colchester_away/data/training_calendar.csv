@@ -1,0 +1,57 @@
+date,week_start,week_theme,session_1,session_2,session_3
+2026-07-20,2026-07-20,Pre-Season,match prep,match prep,match prep
+2026-07-21,2026-07-20,Pre-Season,travel,match,travel
+2026-07-22,2026-07-20,Pre-Season,recovery,rest,rest
+2026-07-23,2026-07-20,Pre-Season,attacking,attacking,rest
+2026-07-24,2026-07-20,Pre-Season,match prep,match prep,match prep
+2026-07-25,2026-07-20,Pre-Season,travel,match,travel
+2026-07-26,2026-07-20,Pre-Season,physical,attacking,rest
+2026-07-27,2026-07-27,Pre-Season,match prep,match prep,match prep
+2026-07-28,2026-07-27,Pre-Season,travel,match,travel
+2026-07-29,2026-07-27,Pre-Season,recovery,rest,rest
+2026-07-30,2026-07-27,Pre-Season,other,physical,rest
+2026-07-31,2026-07-27,Pre-Season,attacking,defending,rest
+2026-08-01,2026-07-27,Pre-Season,individual,individual,physical
+2026-08-02,2026-07-27,Pre-Season,other,possession,rest
+2026-08-03,2026-08-03,Pre-Season,individual,individual,physical
+2026-08-04,2026-08-03,Pre-Season,attacking,physical,rest
+2026-08-05,2026-08-03,Pre-Season,attacking,defending,possession
+2026-08-06,2026-08-03,Pre-Season,attacking,attacking,rest
+2026-08-07,2026-08-03,Pre-Season,match prep,match prep,match prep
+2026-08-08,2026-08-03,Pre-Season,travel,match,travel
+2026-08-09,2026-08-03,Pre-Season,recovery,rest,rest
+2026-08-10,2026-08-10,Defending,defending,defending,rest
+2026-08-11,2026-08-10,Defending,defending,defending,rest
+2026-08-12,2026-08-10,Defending,individual,physical,physical
+2026-08-13,2026-08-10,Defending,defending,possession,rest
+2026-08-14,2026-08-10,Defending,match prep,match prep,match prep
+2026-08-15,2026-08-10,Defending,travel,match,travel
+2026-08-16,2026-08-10,Defending,recovery,rest,rest
+2026-08-17,2026-08-17,Physical,match prep,match prep,match prep
+2026-08-18,2026-08-17,Physical,rest,match,rest
+2026-08-19,2026-08-17,Physical,recovery,rest,rest
+2026-08-20,2026-08-17,Physical,individual,physical,rest
+2026-08-21,2026-08-17,Physical,match prep,match prep,match prep
+2026-08-22,2026-08-17,Physical,rest,match,rest
+2026-08-23,2026-08-17,Physical,other,possession,rest
+2026-08-24,2026-08-24,Attacking,attacking,attacking,rest
+2026-08-25,2026-08-24,Attacking,attacking,attacking,rest
+2026-08-26,2026-08-24,Attacking,individual,physical,physical
+2026-08-27,2026-08-24,Attacking,attacking,possession,rest
+2026-08-28,2026-08-24,Attacking,match prep,match prep,match prep
+2026-08-29,2026-08-24,Attacking,travel,match,travel
+2026-08-30,2026-08-24,Attacking,recovery,rest,rest
+2026-08-31,2026-08-31,Attacking,match prep,match prep,match prep
+2026-09-01,2026-08-31,Attacking,rest,match,rest
+2026-09-02,2026-08-31,Attacking,recovery,rest,rest
+2026-09-03,2026-08-31,Attacking,attacking,attacking,rest
+2026-09-04,2026-08-31,Attacking,match prep,match prep,match prep
+2026-09-05,2026-08-31,Attacking,rest,match,rest
+2026-09-06,2026-08-31,Attacking,physical,attacking,rest
+2026-09-07,2026-09-07,Defending,defending,defending,rest
+2026-09-08,2026-09-07,Defending,defending,defending,rest
+2026-09-09,2026-09-07,Defending,individual,physical,physical
+2026-09-10,2026-09-07,Defending,defending,possession,rest
+2026-09-11,2026-09-07,Defending,match prep,match prep,match prep
+2026-09-12,2026-09-07,Defending,travel,match,travel
+2026-09-13,2026-09-07,Defending,recovery,rest,rest

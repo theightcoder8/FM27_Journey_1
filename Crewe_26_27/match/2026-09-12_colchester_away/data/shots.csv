@@ -1,0 +1,35 @@
+shot,team,clock,minute,xg,goal,scorer
+1,Crewe Alexandra,2.03,2.03,0.2292,0,
+2,Colchester United,3.12,3.12,0.545,1,Kylian Kouassi
+3,Colchester United,8.39,8.39,0.1183,0,
+4,Colchester United,16.35,16.35,0.0358,0,
+5,Crewe Alexandra,22.4,22.4,0.0218,0,
+6,Crewe Alexandra,25.51,25.51,0.0521,0,
+7,Colchester United,32.05,32.05,0.0087,0,
+8,Colchester United,34.83,34.83,0.0127,0,
+9,Colchester United,36.35,36.35,0.4355,1,Kylian Kouassi
+10,Colchester United,37.81,37.81,0.0125,1,Harry Anderson
+11,Colchester United,39.8,39.8,0.0169,0,
+12,Colchester United,40.34,40.34,0.0208,0,
+13,Colchester United,40.9,40.9,0.0636,0,
+14,Crewe Alexandra,43.22,43.22,0.0792,0,
+15,Colchester United,44.66,44.66,0.748,1,Kylian Kouassi
+16,Crewe Alexandra,45.66,45.66,0.3832,1,Charlie McNeill
+17,Crewe Alexandra,48.69,45.39,0.0765,0,
+18,Crewe Alexandra,49.62,46.32,0.0788,0,
+19,Crewe Alexandra,53.98,50.68,0.0088,0,
+20,Colchester United,65.03,61.72,0.1133,0,
+21,Colchester United,66.03,62.72,0.0538,0,
+22,Crewe Alexandra,71.1,67.8,0.0023,0,
+23,Crewe Alexandra,72.26,68.96,0.0535,0,
+24,Colchester United,75.1,71.8,0.0252,0,
+25,Colchester United,75.12,71.81,0.45,1,Ronnie Harvey
+26,Colchester United,78.11,74.81,0.0602,0,
+27,Colchester United,78.65,75.34,0.0272,0,
+28,Colchester United,79.4,76.1,0.0166,0,
+29,Crewe Alexandra,80.25,76.95,0.1417,0,
+30,Crewe Alexandra,84.85,81.55,0.0081,0,
+31,Crewe Alexandra,88.61,85.3,0.029,0,
+32,Crewe Alexandra,88.67,85.37,0.0211,0,
+33,Colchester United,93.5,90.2,0.0748,1,Jack Payne
+34,Crewe Alexandra,97.46,94.16,0.1807,1,Owen Lunt
