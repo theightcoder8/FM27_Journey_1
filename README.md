@@ -12,7 +12,7 @@ Before the season: [transfers and squads of 8 leagues](https://theightcoder8.git
 
 | Match | Matchday | Match | Physical | Training | Leagues |
 |---|---|---|---|---|---|
-| 12 Sep 2026, Colchester 6-2 Crewe | [card](Crewe_26_27/matchday/2026-09-12_colchester_away/prematch_card.png), [table](Crewe_26_27/matchday/2026-09-12_colchester_away/league_table_before_match.png) | [report](Crewe_26_27/match/2026-09-12_colchester_away/colchester_crewe.ipynb) | [report](Crewe_26_27/physical/2026-09-12_colchester_away/colchester_physical.ipynb) | [report](Crewe_26_27/development_training/2026-09-12_colchester_away/colchester_training.ipynb) | [report](Crewe_26_27/leagues/2026-09-12_colchester_away/colchester_leagues.ipynb) |
+| 12 Sep 2026, Colchester 6-2 Crewe | [card](Crewe_26_27/matchday/2026-09-12_colchester_away/prematch_card.png), [table](Crewe_26_27/matchday/2026-09-12_colchester_away/league_table_before_match.png) | [report](Crewe_26_27/match/2026-09-12_colchester_away/colchester_crewe.ipynb) | [report](Crewe_26_27/physical/2026-09-12_colchester_away/colchester_physical.ipynb) | [report](Crewe_26_27/development_training/2026-09-12_colchester_away/colchester_training.ipynb) | [standings](Crewe_26_27/leagues/2026-09-12_colchester_away/) |
 
 ## How it works
 
