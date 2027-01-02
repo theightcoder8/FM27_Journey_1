@@ -1,0 +1,145 @@
+date,team,opponent,venue,goals_for,goals_against,xg,shots,on_target,clear_cut,passes,passes_completed,progressive_passes,key_passes,crosses,headers,headers_won,clearances,tackles,interceptions,fouls,sprints
+2026-08-15,Accrington Stanley,Colchester United,home,1,1,1.24,10,3,2,486,416,24,11,27,35,11,15,15,21,8,47
+2026-08-15,Colchester United,Accrington Stanley,away,1,1,0.41,5,2,1,485,430,37,10,26,33,19,17,9,17,6,61
+2026-08-15,Barnet,Salford City,home,1,1,0.84,9,2,0,514,455,48,7,22,38,13,15,6,31,7,64
+2026-08-15,Salford City,Barnet,away,1,1,1.1,12,4,1,528,447,38,7,22,33,23,17,10,25,8,73
+2026-08-15,Cheltenham Town,Rotherham United,home,0,2,1.46,9,2,1,484,411,33,7,23,49,24,15,11,27,10,56
+2026-08-15,Rotherham United,Cheltenham Town,away,2,0,1.22,14,5,0,498,432,34,7,25,42,19,9,6,31,9,60
+2026-08-15,Chesterfield,Fleetwood Town,home,2,0,2.31,13,5,3,464,405,30,13,23,41,17,14,17,19,14,57
+2026-08-15,Fleetwood Town,Chesterfield,away,0,2,0.96,8,4,0,444,388,45,10,28,34,20,7,7,26,13,56
+2026-08-15,Crawley Town,Crewe Alexandra,home,1,1,1.14,14,4,1,551,460,41,11,32,53,28,15,11,32,5,60
+2026-08-15,Crewe Alexandra,Crawley Town,away,1,1,1.07,16,6,1,544,445,49,17,23,55,25,12,14,34,8,96
+2026-08-15,Gillingham,Walsall,home,1,1,0.8,6,3,1,502,426,26,8,16,43,25,16,9,26,7,56
+2026-08-15,Walsall,Gillingham,away,1,1,0.25,4,1,0,448,410,27,17,29,40,27,12,15,22,9,58
+2026-08-15,Grimsby Town,Exeter City,home,2,1,3.67,17,8,4,501,414,45,11,24,37,22,15,12,25,6,54
+2026-08-15,Exeter City,Grimsby Town,away,1,2,1.2,4,2,2,481,418,41,12,30,38,15,11,9,24,11,47
+2026-08-15,Newport County,Rochdale,home,0,2,1.64,10,4,3,496,432,50,15,28,42,20,13,12,22,4,52
+2026-08-15,Rochdale,Newport County,away,2,0,0.54,10,3,0,504,459,36,11,14,36,24,13,12,26,8,52
+2026-08-15,Northampton Town,Swindon Town,home,1,2,0.23,5,1,0,496,423,35,10,29,42,21,9,11,20,14,42
+2026-08-15,Swindon Town,Northampton Town,away,2,1,1.0,11,6,0,477,410,37,20,15,34,18,13,9,19,7,52
+2026-08-15,Oldham Athletic,Port Vale,home,1,1,0.79,8,2,0,506,438,43,10,23,36,17,14,9,26,6,58
+2026-08-15,Port Vale,Oldham Athletic,away,1,1,1.38,12,6,0,451,382,42,12,15,41,24,16,8,23,9,58
+2026-08-15,Tranmere Rovers,Shrewsbury Town,home,3,1,1.19,12,6,3,495,443,38,15,21,31,19,18,8,29,4,69
+2026-08-15,Shrewsbury Town,Tranmere Rovers,away,1,3,0.23,5,2,0,441,383,32,7,33,47,24,22,7,27,8,48
+2026-08-15,York City,Bristol Rovers,home,1,3,1.27,8,4,1,503,436,28,8,29,33,18,17,4,27,5,56
+2026-08-15,Bristol Rovers,York City,away,3,1,0.37,8,5,0,489,437,34,5,21,30,7,13,4,27,5,55
+2026-08-18,Accrington Stanley,Grimsby Town,home,0,1,1.1,5,3,1,436,381,32,8,14,36,14,12,8,30,6,57
+2026-08-18,Grimsby Town,Accrington Stanley,away,1,0,0.5,8,5,0,528,437,35,10,27,37,19,11,8,20,12,65
+2026-08-18,Bristol Rovers,Colchester United,home,1,0,2.18,13,6,4,461,400,40,10,25,28,16,14,12,26,7,51
+2026-08-18,Colchester United,Bristol Rovers,away,0,1,1.37,9,3,1,490,439,51,13,15,27,15,19,16,27,5,39
+2026-08-18,Chesterfield,Gillingham,home,1,1,1.38,11,3,1,464,412,35,8,20,39,18,14,7,22,7,65
+2026-08-18,Gillingham,Chesterfield,away,1,1,0.5,7,2,0,469,397,35,13,19,36,15,10,11,21,9,49
+2026-08-18,Crewe Alexandra,Walsall,home,1,1,0.73,7,4,0,508,415,47,7,14,56,15,17,7,29,8,44
+2026-08-18,Walsall,Crewe Alexandra,away,1,1,1.38,17,3,1,544,472,52,16,43,55,38,12,14,30,8,67
+2026-08-18,Exeter City,Barnet,home,1,1,0.09,4,3,0,537,453,40,16,42,36,25,13,12,22,8,51
+2026-08-18,Barnet,Exeter City,away,1,1,0.6,10,3,0,496,445,35,9,15,36,16,12,6,15,11,54
+2026-08-18,Fleetwood Town,Oldham Athletic,home,1,1,0.58,8,4,0,429,383,27,10,16,40,22,11,12,24,13,76
+2026-08-18,Oldham Athletic,Fleetwood Town,away,1,1,1.1,10,3,1,499,432,24,11,16,32,16,11,9,28,9,69
+2026-08-18,Northampton Town,Crawley Town,home,2,1,1.27,12,8,0,495,446,33,7,28,36,23,9,6,25,12,72
+2026-08-18,Crawley Town,Northampton Town,away,1,2,0.44,6,2,1,417,369,28,8,17,41,17,7,6,21,13,60
+2026-08-18,Rochdale,Shrewsbury Town,home,0,2,0.69,10,2,0,534,486,24,2,26,41,17,14,7,29,9,81
+2026-08-18,Shrewsbury Town,Rochdale,away,2,0,2.51,12,7,3,510,462,31,6,25,50,26,19,7,16,12,48
+2026-08-18,Salford City,Newport County,home,3,2,1.13,13,5,0,440,386,33,12,23,27,13,18,12,30,8,75
+2026-08-18,Newport County,Salford City,away,2,3,0.37,7,3,0,491,412,51,9,31,35,18,18,12,26,3,50
+2026-08-18,Swindon Town,Port Vale,home,1,1,0.77,12,7,1,441,369,26,11,13,35,18,9,7,24,11,61
+2026-08-18,Port Vale,Swindon Town,away,1,1,0.14,5,4,0,430,383,33,8,13,37,18,11,14,28,12,59
+2026-08-19,Cheltenham Town,York City,home,1,1,0.89,12,6,1,461,393,35,6,25,37,17,12,6,12,15,57
+2026-08-19,York City,Cheltenham Town,away,1,1,1.14,16,4,1,475,403,37,8,30,44,20,19,8,16,8,66
+2026-08-19,Tranmere Rovers,Rotherham United,home,1,1,0.36,7,3,0,481,412,27,7,24,43,16,14,13,20,11,72
+2026-08-19,Rotherham United,Tranmere Rovers,away,1,1,1.64,11,5,1,489,435,39,10,21,67,26,20,14,23,10,47
+2026-08-22,Bristol Rovers,Newport County,home,0,1,0.31,8,1,0,405,361,33,11,15,30,17,16,8,26,3,48
+2026-08-22,Newport County,Bristol Rovers,away,1,0,0.86,12,3,0,457,402,37,14,13,47,25,12,9,17,10,56
+2026-08-22,Colchester United,Oldham Athletic,home,1,1,0.64,11,4,0,480,394,28,7,25,35,14,12,7,28,6,60
+2026-08-22,Oldham Athletic,Colchester United,away,1,1,0.88,9,3,0,522,453,44,13,34,31,16,15,15,25,7,59
+2026-08-22,Crewe Alexandra,Northampton Town,home,1,0,1.92,21,10,2,483,386,45,23,22,51,25,9,11,26,10,62
+2026-08-22,Northampton Town,Crewe Alexandra,away,0,1,0.63,9,7,0,481,415,36,8,36,54,25,21,10,36,11,57
+2026-08-22,Exeter City,Accrington Stanley,home,1,2,1.22,8,2,2,561,475,41,11,20,31,15,14,6,26,10,51
+2026-08-22,Accrington Stanley,Exeter City,away,2,1,1.81,16,5,3,559,473,26,8,22,49,24,12,4,26,13,51
+2026-08-22,Fleetwood Town,Gillingham,home,2,0,1.51,10,4,1,521,446,36,13,15,39,18,18,5,20,9,50
+2026-08-22,Gillingham,Fleetwood Town,away,0,2,0.8,5,0,0,450,377,25,5,31,46,23,10,7,32,11,58
+2026-08-22,Port Vale,Tranmere Rovers,home,3,1,0.74,16,8,0,592,533,53,7,17,36,18,13,3,35,7,53
+2026-08-22,Tranmere Rovers,Port Vale,away,1,3,0.33,2,1,1,545,480,36,11,35,39,19,14,9,24,5,63
+2026-08-22,Rochdale,Crawley Town,home,2,0,0.51,10,6,0,488,420,41,8,17,48,18,10,6,22,11,69
+2026-08-22,Crawley Town,Rochdale,away,0,2,1.12,11,3,1,468,423,33,11,22,40,21,12,14,24,10,46
+2026-08-22,Rotherham United,York City,home,1,1,0.44,5,3,0,521,433,40,12,25,38,16,8,14,35,8,53
+2026-08-22,York City,Rotherham United,away,1,1,1.55,8,2,1,512,446,22,8,16,30,19,7,8,28,6,59
+2026-08-22,Salford City,Chesterfield,home,1,1,0.71,10,6,0,435,372,27,11,28,28,18,5,7,22,13,54
+2026-08-22,Chesterfield,Salford City,away,1,1,0.65,10,5,0,551,480,34,5,15,33,20,13,5,23,6,57
+2026-08-22,Shrewsbury Town,Barnet,home,0,0,1.32,9,4,1,507,415,39,9,22,46,21,16,6,33,9,55
+2026-08-22,Barnet,Shrewsbury Town,away,0,0,0.93,8,1,1,521,431,43,10,27,32,18,19,14,26,10,58
+2026-08-22,Swindon Town,Cheltenham Town,home,3,2,2.0,13,6,1,480,419,42,13,18,44,24,19,9,27,9,66
+2026-08-22,Cheltenham Town,Swindon Town,away,2,3,1.88,13,7,2,474,400,31,10,27,40,19,7,8,17,11,63
+2026-08-22,Walsall,Grimsby Town,home,1,1,0.27,6,3,0,464,402,50,13,24,28,15,12,11,22,6,50
+2026-08-22,Grimsby Town,Walsall,away,1,1,0.78,15,3,0,509,437,40,12,21,35,12,17,9,36,4,59
+2026-08-29,Barnet,Cheltenham Town,home,1,1,3.0,14,10,4,404,371,41,12,14,25,13,16,11,24,7,57
+2026-08-29,Cheltenham Town,Barnet,away,1,1,0.43,6,3,0,495,432,26,7,24,34,17,9,11,21,11,75
+2026-08-29,Colchester United,Rochdale,home,1,1,0.99,11,7,0,464,429,29,13,22,59,38,14,13,21,8,47
+2026-08-29,Rochdale,Colchester United,away,1,1,1.3,10,3,3,586,514,33,4,25,48,22,6,5,29,8,66
+2026-08-29,Crawley Town,Bristol Rovers,home,2,2,1.48,11,6,1,491,429,26,14,22,49,23,17,11,25,3,55
+2026-08-29,Bristol Rovers,Crawley Town,away,2,2,0.92,7,3,2,430,354,34,13,30,41,23,17,16,26,7,55
+2026-08-29,Gillingham,Northampton Town,home,1,1,0.71,8,4,1,385,323,24,14,19,56,46,14,6,29,5,58
+2026-08-29,Northampton Town,Gillingham,away,1,1,2.36,10,4,2,497,440,39,9,25,48,30,10,9,21,15,64
+2026-08-29,Grimsby Town,Fleetwood Town,home,1,2,0.9,8,4,0,524,465,38,11,27,45,25,15,7,20,7,71
+2026-08-29,Fleetwood Town,Grimsby Town,away,2,1,1.46,10,4,2,526,467,34,16,19,45,29,18,8,19,7,54
+2026-08-29,Newport County,Tranmere Rovers,home,2,1,1.4,14,9,1,511,448,39,13,26,49,24,12,10,26,5,64
+2026-08-29,Tranmere Rovers,Newport County,away,1,2,0.61,9,3,0,448,387,31,16,15,43,21,10,11,25,7,56
+2026-08-29,Oldham Athletic,Swindon Town,home,1,1,0.66,9,5,0,476,396,30,11,24,42,30,17,10,29,8,51
+2026-08-29,Swindon Town,Oldham Athletic,away,1,1,0.84,14,5,0,472,415,42,11,21,39,26,13,13,19,9,59
+2026-08-29,Port Vale,Crewe Alexandra,home,2,2,0.96,12,7,1,491,435,43,13,27,37,22,24,16,18,14,77
+2026-08-29,Crewe Alexandra,Port Vale,away,2,2,3.16,20,10,3,487,418,43,19,23,38,15,15,9,21,7,92
+2026-08-29,Rotherham United,Chesterfield,home,0,1,1.66,9,2,2,487,435,35,11,12,26,8,17,9,20,7,65
+2026-08-29,Chesterfield,Rotherham United,away,1,0,1.19,11,3,1,566,491,51,10,23,32,17,18,12,28,8,54
+2026-08-29,Shrewsbury Town,Salford City,home,2,1,0.42,7,2,0,452,410,25,8,24,57,42,15,12,22,9,40
+2026-08-29,Salford City,Shrewsbury Town,away,1,2,0.27,8,5,0,409,365,43,9,15,31,14,19,14,23,6,57
+2026-08-29,Walsall,Accrington Stanley,home,2,0,1.01,12,6,0,552,471,41,16,10,32,16,19,10,28,6,43
+2026-08-29,Accrington Stanley,Walsall,away,0,2,1.39,6,2,2,443,381,24,7,21,35,16,8,4,30,12,49
+2026-08-29,York City,Exeter City,home,3,1,0.49,9,5,0,507,443,39,5,35,44,22,16,6,25,6,64
+2026-08-29,Exeter City,York City,away,1,3,0.72,8,4,0,477,393,31,6,26,33,17,18,7,31,12,57
+2026-09-05,Accrington Stanley,Crawley Town,home,2,0,1.07,9,4,2,503,436,38,17,22,46,22,19,11,24,6,60
+2026-09-05,Crawley Town,Accrington Stanley,away,0,2,0.43,7,2,0,487,423,47,8,25,41,20,17,8,27,8,42
+2026-09-05,Bristol Rovers,Rotherham United,home,1,0,1.32,19,9,1,567,497,45,9,36,24,10,14,9,32,6,62
+2026-09-05,Rotherham United,Bristol Rovers,away,0,1,0.53,5,1,1,455,410,29,10,26,39,19,12,8,19,10,51
+2026-09-05,Cheltenham Town,Grimsby Town,home,1,0,1.06,12,6,1,471,403,28,10,18,36,13,12,9,27,11,71
+2026-09-05,Grimsby Town,Cheltenham Town,away,0,1,1.9,12,5,1,456,402,37,7,10,31,17,13,9,23,8,69
+2026-09-05,Chesterfield,Barnet,home,2,1,0.87,7,4,1,499,434,56,12,21,26,8,13,15,24,8,72
+2026-09-05,Barnet,Chesterfield,away,1,2,0.64,8,5,0,432,363,41,9,24,38,24,17,12,31,8,62
+2026-09-05,Crewe Alexandra,York City,home,1,1,1.69,9,3,2,500,421,45,8,25,36,21,10,8,23,9,93
+2026-09-05,York City,Crewe Alexandra,away,1,1,0.49,7,1,0,532,479,40,8,33,36,14,15,10,24,12,79
+2026-09-05,Exeter City,Walsall,home,1,1,0.03,2,1,0,540,480,41,11,31,35,19,12,8,22,6,57
+2026-09-05,Walsall,Exeter City,away,1,1,0.25,9,6,0,482,403,40,11,13,30,21,10,10,20,11,56
+2026-09-05,Fleetwood Town,Shrewsbury Town,home,2,1,1.62,11,4,3,501,417,37,16,17,38,26,19,10,28,8,68
+2026-09-05,Shrewsbury Town,Fleetwood Town,away,1,2,0.24,9,3,0,526,460,32,9,23,36,19,17,2,25,15,50
+2026-09-05,Northampton Town,Newport County,home,4,0,1.23,12,8,2,515,446,45,15,32,43,19,20,10,16,5,49
+2026-09-05,Newport County,Northampton Town,away,0,4,1.72,8,3,1,475,408,37,7,17,51,28,15,10,27,8,52
+2026-09-05,Rochdale,Gillingham,home,1,1,1.13,7,3,1,424,364,39,16,29,42,23,11,9,23,9,49
+2026-09-05,Gillingham,Rochdale,away,1,1,0.7,7,4,1,440,370,19,6,15,46,23,15,13,27,10,54
+2026-09-05,Salford City,Port Vale,home,1,1,0.73,11,6,0,444,394,27,7,21,25,12,8,9,28,11,62
+2026-09-05,Port Vale,Salford City,away,1,1,0.78,9,2,1,433,374,28,6,19,44,27,14,9,26,11,53
+2026-09-05,Swindon Town,Colchester United,home,0,2,0.05,4,2,0,534,469,45,11,27,33,17,13,7,19,5,58
+2026-09-05,Colchester United,Swindon Town,away,2,0,0.98,12,4,0,501,438,50,11,17,36,17,10,10,31,13,67
+2026-09-05,Tranmere Rovers,Oldham Athletic,home,1,0,1.83,7,3,2,509,436,34,10,22,43,25,23,13,21,8,53
+2026-09-05,Oldham Athletic,Tranmere Rovers,away,0,1,0.23,4,1,0,460,384,36,15,23,33,18,13,11,19,5,55
+2026-09-12,Barnet,Accrington Stanley,home,1,2,0.71,7,4,1,500,455,47,16,17,30,18,18,16,21,4,69
+2026-09-12,Accrington Stanley,Barnet,away,2,1,0.66,11,5,1,469,403,28,8,25,53,33,21,13,29,4,61
+2026-09-12,Colchester United,Crewe Alexandra,home,6,2,2.84,19,11,4,575,505,36,19,32,56,29,23,4,28,8,93
+2026-09-12,Crewe Alexandra,Colchester United,away,2,6,1.37,15,9,1,476,387,55,16,32,56,27,20,14,23,13,95
+2026-09-12,Crawley Town,Cheltenham Town,home,2,1,0.76,10,5,0,545,449,35,13,20,49,26,14,9,27,7,42
+2026-09-12,Cheltenham Town,Crawley Town,away,1,2,0.27,9,3,0,416,357,22,9,21,29,13,15,6,26,8,48
+2026-09-12,Gillingham,Tranmere Rovers,home,0,1,1.84,13,2,4,500,426,34,12,14,51,29,14,14,26,4,60
+2026-09-12,Tranmere Rovers,Gillingham,away,1,0,0.77,5,1,1,502,417,38,16,27,34,21,13,9,32,6,56
+2026-09-12,Grimsby Town,Bristol Rovers,home,1,1,0.8,13,4,0,446,386,42,20,20,37,21,12,12,20,10,51
+2026-09-12,Bristol Rovers,Grimsby Town,away,1,1,1.69,10,5,2,448,413,46,13,24,24,8,15,7,29,3,59
+2026-09-12,Newport County,Fleetwood Town,home,1,0,0.77,18,4,0,483,414,40,10,29,38,18,12,12,35,6,60
+2026-09-12,Fleetwood Town,Newport County,away,0,1,1.38,8,3,2,496,437,38,11,26,33,16,10,8,27,7,58
+2026-09-12,Oldham Athletic,Chesterfield,home,2,1,2.1,11,8,2,420,362,28,18,15,39,27,8,13,28,13,64
+2026-09-12,Chesterfield,Oldham Athletic,away,1,2,1.63,11,6,1,490,448,35,15,22,24,11,18,9,25,10,59
+2026-09-12,Port Vale,Exeter City,home,0,0,0.31,7,3,0,538,473,50,10,22,36,15,13,12,19,8,65
+2026-09-12,Exeter City,Port Vale,away,0,0,0.26,9,1,0,535,466,40,8,20,40,21,18,11,23,3,55
+2026-09-12,Shrewsbury Town,Northampton Town,home,2,1,1.42,9,4,2,467,391,33,11,30,54,32,11,12,26,12,53
+2026-09-12,Northampton Town,Shrewsbury Town,away,1,2,1.54,14,8,1,506,450,21,3,13,42,21,9,3,35,9,77
+2026-09-12,Walsall,Rochdale,home,1,1,0.86,10,4,1,466,426,30,9,20,33,22,10,6,23,6,58
+2026-09-12,Rochdale,Walsall,away,1,1,1.4,13,7,2,486,432,43,12,12,47,25,11,9,19,11,58
+2026-09-12,York City,Swindon Town,home,1,1,0.53,10,3,1,519,470,40,12,25,36,17,18,15,21,3,50
+2026-09-12,Swindon Town,York City,away,1,1,1.42,8,3,1,451,392,22,10,20,42,17,11,8,31,7,53
+2026-09-13,Rotherham United,Salford City,home,2,1,1.0,11,7,0,503,437,39,9,20,50,21,13,10,30,7,70
+2026-09-13,Salford City,Rotherham United,away,1,2,0.64,6,4,0,420,356,36,15,23,35,7,14,15,21,5,65
